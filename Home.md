@@ -2,9 +2,9 @@
 
 # MapmyIndia Vector Tiles Plugin for Interactive Map JS SDK
 
+Full documentation available here: [https://www.mapmyindia.com/api/advanced-maps/doc/interactive-map-api](https://www.mapmyindia.com/api/advanced-maps/doc/interactive-map-api). 
 
-
-
+You can get your api key to be used in this document here: [https://www.mapmyindia.com/api/signup](https://www.mapmyindia.com/api/signup)
 
 
 For any queries and support, please contact: 
