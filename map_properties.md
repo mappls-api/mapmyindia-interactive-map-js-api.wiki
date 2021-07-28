@@ -23,7 +23,7 @@ var map= new MapmyIndia.Map
 1. Center: centerpoints;  _defines the center of the map_
 1. zoomControl: true; _to show or hide the zoom controls_
 1. coronaLink: false; _to show or hide the corona layers link_
-1. token_callback: function(d){console.log(d);} _ callbacks for token expiry_
+1. token_callback: function(d){console.log(d);} _callback for token expiry_
 1. search: false, _to show or hide the search bar_
 1. Traffic: true, _to show or hide the traffic layer_
 1. zoom:17; _to set the zoom level of the map_
