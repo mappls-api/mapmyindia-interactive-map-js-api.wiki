@@ -1,6 +1,6 @@
 # Map Properties
 
-Please refer to the map properties implemented and available from vesion 1.5
+Please refer to the map properties implemented and available from version 1.5
 
 ## Implementation
 
